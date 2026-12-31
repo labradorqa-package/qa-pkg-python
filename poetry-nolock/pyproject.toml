@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "qa-pkg-python-poetry-nolock"
+version = "1.0.0"
+description = "IVAS QA fixture"
+authors = []
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.9,<4.0"
+sqlparse = "==0.2.4"
+requests = "==2.19.1"
+typing_extensions = "==4.12.2"
+
+[tool.poetry.group.dev.dependencies]
+Pygments = "==2.7.3"

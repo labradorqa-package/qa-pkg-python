@@ -1,0 +1,12 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+sqlparse = ">=0.4.0"
+requests = ">=2.19.1"
+typing_extensions = ">=4.12.2"
+
+[dev-packages]
+Pygments = ">=2.7.3"

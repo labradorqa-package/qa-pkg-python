@@ -1,0 +1,18 @@
+[project]
+name = "qa-pkg-python-poetry-pep621"
+version = "1.0.0"
+description = "IVAS QA fixture"
+requires-python = ">=3.9,<4.0"
+dependencies = [
+    "sqlparse>=0.4.3",
+    "requests>=2.19.1",
+    "typing_extensions>=4.12.2",
+]
+
+[dependency-groups]
+dev = [
+    "Pygments>=2.7.3",
+]
+
+[tool.poetry]
+package-mode = false

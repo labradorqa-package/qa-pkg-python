@@ -1,0 +1,456 @@
+{
+  "note": "폴더별로 나와야 하는 패키지. scope=dev 는 개발용(테스트) 의존성이라 제외 설정이면 나오지 않는다. version 이 null 이면 분석 시점의 최신 버전이라 버전을 비교하지 않는다. vulnerable 은 OSV 에 취약점이 등록된 버전인지(2026-12-31 조회).",
+  "folders": {
+    "poetry-classic": {
+      "lock": "poetry.lock",
+      "packages": [
+        {
+          "name": "sqlparse",
+          "version": "0.4.4",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "requests",
+          "version": "2.19.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "typing-extensions",
+          "version": "4.12.2",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "urllib3",
+          "version": "1.23",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "idna",
+          "version": "2.7",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "chardet",
+          "version": "3.0.4",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "certifi",
+          "version": "2026.11.20",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "pygments",
+          "version": "2.7.3",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        }
+      ]
+    },
+    "poetry-pep621": {
+      "lock": "poetry.lock",
+      "packages": [
+        {
+          "name": "sqlparse",
+          "version": "0.4.3",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "requests",
+          "version": "2.19.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "typing-extensions",
+          "version": "4.12.2",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "urllib3",
+          "version": "1.23",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "idna",
+          "version": "2.7",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "chardet",
+          "version": "3.0.4",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "certifi",
+          "version": "2026.11.20",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "pygments",
+          "version": "2.7.3",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        }
+      ]
+    },
+    "uv": {
+      "lock": "uv.lock",
+      "packages": [
+        {
+          "name": "sqlparse",
+          "version": "0.4.2",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "requests",
+          "version": "2.19.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "typing-extensions",
+          "version": "4.12.2",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "urllib3",
+          "version": "1.23",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "idna",
+          "version": "2.7",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "chardet",
+          "version": "3.0.4",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "certifi",
+          "version": "2026.11.20",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "pygments",
+          "version": "2.7.3",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        }
+      ]
+    },
+    "pdm": {
+      "lock": "pdm.lock",
+      "packages": [
+        {
+          "name": "sqlparse",
+          "version": "0.4.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "requests",
+          "version": "2.19.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "typing-extensions",
+          "version": "4.12.2",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "urllib3",
+          "version": "1.23",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "idna",
+          "version": "2.7",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "chardet",
+          "version": "3.0.4",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "certifi",
+          "version": "2026.11.20",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "pygments",
+          "version": "2.7.3",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        }
+      ]
+    },
+    "pipenv": {
+      "lock": "Pipfile.lock",
+      "packages": [
+        {
+          "name": "sqlparse",
+          "version": "0.4.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "requests",
+          "version": "2.19.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "typing-extensions",
+          "version": "4.12.2",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "urllib3",
+          "version": "1.23",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "idna",
+          "version": "2.7",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "chardet",
+          "version": "3.0.4",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "certifi",
+          "version": "2026.11.20",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "pygments",
+          "version": "2.7.3",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        }
+      ]
+    },
+    "pip-requirements": {
+      "lock": null,
+      "packages": [
+        {
+          "name": "sqlparse",
+          "version": "0.3.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "requests",
+          "version": "2.19.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "typing-extensions",
+          "version": "4.12.2",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "urllib3",
+          "version": "1.23",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "idna",
+          "version": "2.7",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "chardet",
+          "version": "3.0.4",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "certifi",
+          "version": null,
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ]
+    },
+    "pip-include": {
+      "lock": null,
+      "packages": [
+        {
+          "name": "sqlparse",
+          "version": "0.3.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "requests",
+          "version": "2.19.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "typing-extensions",
+          "version": "4.12.2",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "urllib3",
+          "version": "1.23",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "idna",
+          "version": "2.7",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "chardet",
+          "version": "3.0.4",
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "certifi",
+          "version": null,
+          "relation": "transitive",
+          "parent": "requests",
+          "scope": "prod",
+          "vulnerable": false
+        }
+      ]
+    },
+    "poetry-nolock": {
+      "lock": null,
+      "packages": [],
+      "note": "잠금 파일이 없으면 분석하지 않는 것이 공식 지원 방식이다. 결과가 비어야 맞다."
+    },
+    "pipenv-nolock": {
+      "lock": null,
+      "packages": [],
+      "note": "잠금 파일이 없으면 분석하지 않는 것이 공식 지원 방식이다. 결과가 비어야 맞다."
+    }
+  }
+}
